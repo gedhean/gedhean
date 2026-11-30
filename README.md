@@ -94,8 +94,6 @@ spec:
 2022 ──● Senior SRE @ Flutter Brazil                    90k rps · 99.95% · MTTR 1h → 15min
        │
 2025 ──● Staff SRE @ Flutter Brazil                     org-wide standards · Deeb · ~50% AWS cost cut
-       │
- now ──◌ next mission: your team? 🚀
 ```
 
 ## 🔭 Featured work
